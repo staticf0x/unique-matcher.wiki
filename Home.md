@@ -1,3 +1,1 @@
-# Installation
-
-# Usage
+# Welcome to Unique Matcher's wiki
