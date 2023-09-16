@@ -21,9 +21,25 @@ You can verify the installation is correct by opening Command Prompt and running
 
 ![env_var_3](https://github.com/staticf0x/unique-matcher/assets/44530786/81bdfffe-9f38-415d-9aab-6ec9cc5ee1ad)
 
+## Install AutoHotKey
+
+Download AHK v1.1 from the [official website](https://www.autohotkey.com/). Somehow it doesn't work with 2.0, yet.
+
 ## Run the install.bat script
 
-This will install required dependencies, create the AHK script and download the required assets (`items` folder).
+This will do the following:
+
+- Install required dependencies
+- Create the AHK script
+- Download the required assets (`items` folder)
+
+## Verify installation
+
+Double click the `check.bat` file to run a few check to verify the installation:
+
+- That Python is installed
+- That Tesseract is installed
+- That all dependencies are installed
 
 ## Start the AHK shortcut
 
