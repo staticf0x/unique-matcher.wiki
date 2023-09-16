@@ -36,6 +36,8 @@ If the previous step got us the correct item name, the detection is done and we 
 
 If the unique item is the only one for a given base, the detection is done and again we have 100% accurate result.
 
+*Note*: this is where the attributes `enabled` (drop-disabled items) and `global` (specific drops) come in handy to limit the amount of possible uniques per base.
+
 ## Template matching
 
 If neither item name or "only base" methods yield results, we attempt to match the item against its artwork. Thanks to knowing the base name we can only match the unknown image against a smaller set of items. These items have known dimensions and the base is the same, which allows us to crop the unique item even further, from 104x208px to let's say 52x52px for ring, amulets and such. This greatly improves accuracy and if the detection fails, it might be that `items.csv` has an incorrect value in `width` or `height`.
