@@ -33,6 +33,10 @@ This will do the following:
 - Create the AHK script
 - Download the required assets (`items` folder)
 
+## Download the screenshotter tool
+
+Download `screen.exe` into the folder with `unique-matcher` from [Releases](https://github.com/staticf0x/unique-matcher/releases).
+
 ## Verify installation
 
 Double click the `check.bat` file to run a few check to verify the installation:
