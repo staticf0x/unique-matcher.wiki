@@ -2,16 +2,7 @@
 
 ## Download the latest release
 
-Go to [Releases](https://github.com/staticf0x/unique-matcher/releases) and download the latest version. Use the option *Source code (zip)* and extract it anywhere in your system.
-
-## Install Python 3.11
-
-- Download and install https://www.python.org/ftp/python/3.11.5/python-3.11.5-amd64.exe
-- During installation, check the **"Add Python 3.11 to PATH"**
-
-![python_path](https://github.com/staticf0x/unique-matcher/assets/44530786/74ced27b-e54d-4bfb-9292-cfe30b288d33)
-
-You can verify the installation is correct by opening Command Prompt and running: `python --version`
+Go to [Releases](https://github.com/staticf0x/unique-matcher/releases) and download the latest version installer.
 
 ## Install Tesseract OCR
 
@@ -27,31 +18,11 @@ You can verify the installation is correct by opening Command Prompt and running
 
 ## Install AutoHotKey
 
-Download AHK v1.1 from the [official website](https://www.autohotkey.com/). Somehow it doesn't work with 2.0, yet.
-
-## Run the install.bat script
-
-This will do the following:
-
-- Install required dependencies
-- Create the AHK script
-- Download the required assets (`items` folder)
-
-## Download the screenshotter tool
-
-Download `screen.exe` into the root folder (where files like `main.py` or `pyproject.toml` are) from [Releases](https://github.com/staticf0x/unique-matcher/releases).
-
-## Verify installation
-
-Double click the `check.bat` file to run a few check to verify the installation:
-
-- That Python is installed
-- That Tesseract is installed
-- That all dependencies are installed
+Download AHK v2 from the [official website](https://www.autohotkey.com/).
 
 ## Start the AHK shortcut
 
-Double click `screenshot.ahk` to start the script. Then use <kbd>Win</kbd>+<kbd>s</kbd> to make a screenshot in-game.
+Run **UniqueMatcher.exe**, which generates a script for AHK and then double click **screenshot.ahk** to start the script. Then use <kbd>Win</kbd>+<kbd>s</kbd> to make a screenshot in-game.
 
 # Linux
 
