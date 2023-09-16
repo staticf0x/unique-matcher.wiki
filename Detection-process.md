@@ -50,7 +50,7 @@ Now we have exactly 1 result for each unique item for a given base. Again, the o
 
 ## Histogram comparison
 
-For some items the template matching doesn't provide accurate enough results. For such cases, we use [OpenCV's histogram comparison](https://docs.opencv.org/3.4/d8/dc8/tutorial_histogram_comparison.html). This gives us a value we call `hist_val` and the process of selecting the best result is the same as with `min_val`: the lowest wins.
+For some items the template matching doesn't provide accurate enough results. For such cases, we use [OpenCV's histogram comparison](https://docs.opencv.org/3.4/d8/dc8/tutorial_histogram_comparison.html). This gives us a value we call `hist_val` and the process of selecting the best result is the same as with `min_val` - the lowest wins.
 
 The best example of items that need histogram comparison is [Berek's Pass](https://www.poewiki.net/wiki/Berek%27s_Pass), [Berek's Grip](https://www.poewiki.net/wiki/Berek%27s_Grip) and [Berek's Respite](https://www.poewiki.net/wiki/Berek%27s_Respite). Since the template matching only uses grayscale images, the subtle difference between the colored stones cannot be detected. However, a histogram provides the information about colors in the image, which is why Two-Stone Rings are always matched using histogram comparison.
 
