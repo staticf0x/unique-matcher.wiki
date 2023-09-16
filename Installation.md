@@ -21,6 +21,14 @@ You can verify the installation is correct by opening Command Prompt and running
 
 ![env_var_3](https://github.com/staticf0x/unique-matcher/assets/44530786/81bdfffe-9f38-415d-9aab-6ec9cc5ee1ad)
 
+## Run the install.bat script
+
+This will install required dependencies, create the AHK script and download the required assets (`items` folder).
+
+## Start the AHK shortcut
+
+Double click `screenshot.ahk` to start the script. Then use <kbd>Win</kbd>+<kbd>s</kbd> to make a screenshot in-game.
+
 # Linux
 
 You need Python 3.11+ and [Poetry](https://github.com/python-poetry/poetry).
