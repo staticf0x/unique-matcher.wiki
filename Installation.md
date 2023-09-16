@@ -39,7 +39,7 @@ This will do the following:
 
 ## Download the screenshotter tool
 
-Download `screen.exe` into the folder with `unique-matcher` from [Releases](https://github.com/staticf0x/unique-matcher/releases).
+Download `screen.exe` into the root folder (where files like `main.py` or `pyproject.toml` are) from [Releases](https://github.com/staticf0x/unique-matcher/releases).
 
 ## Verify installation
 
