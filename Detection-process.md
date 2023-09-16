@@ -10,7 +10,13 @@ There are two version: one line (unidentified item) and two line (identified ite
 
 Then the guide start helps us crop the item image. Since we don't know what item it is yet, we cannot crop out just the item, we have to crop the maximum size, which is 104x208px, which accounts also for some room around the item, just in case.
 
+![crop1](https://github.com/staticf0x/unique-matcher/assets/44530786/5f412d69-b092-435c-aa22-b0691072402c)
+ → 
+![image](https://github.com/staticf0x/unique-matcher/assets/44530786/98890070-f59f-41e3-8a8f-d43225c9892a)
+
 The next step is to crop out the item title. For unidentified items, it is just the base name and for identified items, it includes the item name. This image part is then processed using Tesseract OCR. Some preprocessing is required to improve the accuracy of OCR, such as adding a 1px white border around the image.
+
+![crop2](https://github.com/staticf0x/unique-matcher/assets/44530786/59674d07-0d41-4d14-983b-b3547ec5a30b)
 
 The output from Tesseract is not ideal, so some clean up is required. Only letters are allowed (which is why item's `file` attribute doesn't contain apostrophes) and words shorter than 3 letters are discarded. Then based on whether the item is identified or not, we either parse just the item base or the name, too. The parsed base is then compared against the list of known item bases and the optional item name is also compared against the list of items in `items.csv`. If the base isn't detected, the whole detection fails. If the item name isn't detected, the program will continue as if the item was unidentified and use other methods.
 
@@ -51,3 +57,7 @@ The best example of items that need histogram comparison is [Berek's Pass](https
 ## Picking aliased items
 
 If the process finds that the identified item is an alias, the non-aliased version of an item is returned. For example, [Agnerod West](https://www.poewiki.net/wiki/Agnerod_West) will always be detected as [Agnerod South](https://www.poewiki.net/wiki/Agnerod_South).
+
+## Debugging the detection process
+
+There is a lot of information in the log (`data/logs` or terminal output). However, there is also a tool specifically written to help with the detection. Run it like this: `python3 match.py <path to screenshot> --html`. This will generate a web page with all known information about the matched item and possible results, with item images, their progression through the code and links to poewiki.net.
