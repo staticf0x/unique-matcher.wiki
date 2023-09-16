@@ -1,5 +1,9 @@
 # Windows
 
+## Download the latest release
+
+Go to [Releases](https://github.com/staticf0x/unique-matcher/releases) and download the latest version. Use the option *Source code (zip)* and extract it anywhere in your system.
+
 ## Install Python 3.11
 
 - Download and install https://www.python.org/ftp/python/3.11.5/python-3.11.5-amd64.exe
