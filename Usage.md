@@ -4,6 +4,10 @@
 
 Unique Matcher currently supports only resolution of 1920x1080px in fullscreen mode. If you play PoE in windowed mode, the matching will likely fail. You can optionally force enable other resolutions by setting `OPT_ALLOW_NON_FULLHD` in `unique_matcher/constants.py` to `True`, but you have been warned.
 
+## Socket notches
+
+Using socket notches other than the basic ones will decrease accuracy on socketed items (the more sockets, the lower the accuracy). For best results use the basic ones.
+
 # Running the app
 
 ![image](https://github.com/staticf0x/unique-matcher/assets/44530786/38074025-1e0f-4e0e-8f22-ea636e9a6c40)
