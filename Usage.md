@@ -24,7 +24,11 @@ The app processes screenshots from the `data/queue` folder, on success they are 
 
 Results are saved into a CSV file in `data/results`. The files are named according to the current date and time. If you click the *Create snapshot* button, a new file will be created and used until the app is closed or you click the button again. This is useful to differentiate between several runs/maps/locations.
 
-## Factors affecting detection accuracy
+## Logs
+
+In case you find an issue, report it in [Issues](https://github.com/staticf0x/unique-matcher/issues) and include the last log from `data/logs`.
+
+# Factors affecting detection accuracy
 
 ### Socket notches
 
@@ -56,7 +60,3 @@ These items are 1x3 in inventory, but if there are 2 or 3 sockets, they obscure 
 
 This item base is known to cause issues. If you take a look at [Turquoise Amulets
 ](https://www.poewiki.net/wiki/Turquoise_Amulet) uniques, [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) is a bit similar to [Ungil's Harmony](https://www.poewiki.net/wiki/Ungil%27s_Harmony). If this is combined with some background noise, these two can be mis-detected.
-
-## Logs
-
-In case you find an issue, report it in [Issues](https://github.com/staticf0x/unique-matcher/issues) and include the last log from `data/logs`.
