@@ -30,7 +30,7 @@ In case you find an issue, report it in [Issues](https://github.com/staticf0x/un
 
 # Factors affecting detection accuracy
 
-### Socket notches
+## Socket notches
 
 As already mentioned, Socket Notches affect the accuracy. Here you can see the difference:
 
@@ -40,7 +40,7 @@ As already mentioned, Socket Notches affect the accuracy. Here you can see the d
 
 You can of course test the app with any notches, it should probably still be very accurate.
 
-### Background noise
+## Background noise
 
 Since the item image is semi-transparent, you can see what's in the background and so does Unique Matcher. If the item cannot be detected, try moving it somewhere without stuff in background. See different [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) for example:
 
@@ -50,13 +50,13 @@ Since the item image is semi-transparent, you can see what's in the background a
 
 General rule of a thumb is that the more uniform the background, the better the results.
 
-### Daggers and wands with 2-3 sockets
+## Daggers and wands with 2-3 sockets
 
 These items are 1x3 in inventory, but if there are 2 or 3 sockets, they obscure the item image. This can result in mis-detected items. See [Taproot](https://www.poewiki.net/wiki/Taproot) for example:
 
 ![Taproot_unid](https://github.com/staticf0x/unique-matcher/assets/44530786/78d67127-cab4-4569-836c-4eea8bc8996d)
 
-### Turquoise Amulets
+## Turquoise Amulets
 
 This item base is known to cause issues. If you take a look at [Turquoise Amulets
 ](https://www.poewiki.net/wiki/Turquoise_Amulet) uniques, [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) is a bit similar to [Ungil's Harmony](https://www.poewiki.net/wiki/Ungil%27s_Harmony). If this is combined with some background noise, these two can be mis-detected.
