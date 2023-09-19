@@ -60,3 +60,7 @@ These items are 1x3 in inventory, but if there are 2 or 3 sockets, they obscure 
 
 This item base is known to cause issues. If you take a look at [Turquoise Amulets
 ](https://www.poewiki.net/wiki/Turquoise_Amulet) uniques, [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) is a bit similar to [Ungil's Harmony](https://www.poewiki.net/wiki/Ungil%27s_Harmony). If this is combined with some background noise, these two can be mis-detected.
+
+## Aliased items
+
+Some items have variants that have the same image. The best example is [Agnerod South](https://www.poewiki.net/wiki/Agnerod_South) and its variants North, West and East. This is impossible for Unique Matcher to distinguish, so it will detect **Agnerod South** every time either variant drops.
