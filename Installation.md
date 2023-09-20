@@ -22,7 +22,7 @@ Download AHK v2 from the [official website](https://www.autohotkey.com/).
 
 ## Start the AHK shortcut
 
-Run **UniqueMatcher.exe**, which generates a script for AHK and then double click **screenshot.ahk** to start the script. Then use <kbd>Win</kbd>+<kbd>s</kbd> to make a screenshot in-game.
+Run **UniqueMatcher.exe**, which generates a script for AHK and then use *File > Start AHK script*. The default shortcut is <kbd>Win</kbd>+<kbd>s</kbd> to make a screenshot in-game, you can change it using *Edit > Change screenshot shortcut*.
 
 # Linux
 
