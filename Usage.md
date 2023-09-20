@@ -10,6 +10,10 @@ Unique Matcher currently supports only resolution of 1920x1080px in fullscreen m
 
 Using socket notches other than the basic ones will decrease accuracy on socketed items (the more sockets, the lower the accuracy). For best results use the basic ones.
 
+## Changing the screenshot shortcut
+
+Use the menu option *Edit > Change screenshot shortcut* to configure the shortcut for the AHK script.
+
 # Running the app
 
 ## Obtaining screenshots
