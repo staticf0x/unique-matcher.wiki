@@ -4,18 +4,6 @@
 
 Go to [Releases](https://github.com/staticf0x/unique-matcher/releases) and download the latest version installer.
 
-## Install Tesseract OCR
-
-- Download and install https://github.com/UB-Mannheim/tesseract/wiki#tesseract-installer-for-windows
-- You don't have to check any extra scripts or languages
-- Add Tesseract to PATH
-
-![env_var_1](https://github.com/staticf0x/unique-matcher/assets/44530786/043da275-048c-4360-9945-2d5b85e881f0)
-
-![env_var_2](https://github.com/staticf0x/unique-matcher/assets/44530786/9834284a-0a55-465d-bcf8-4eb24f96f04c)
-
-![env_var_3](https://github.com/staticf0x/unique-matcher/assets/44530786/81bdfffe-9f38-415d-9aab-6ec9cc5ee1ad)
-
 ## Install AutoHotKey
 
 Download AHK v2 from the [official website](https://www.autohotkey.com/).
