@@ -2,15 +2,15 @@
 
 You can obtain these numbers by running by running the Benchmark.
 
-| Data set      | Items | Screenshots | Accuracy    |
-| ------------- | ----- | ----------- | ----------- |
-| Elinvynia     | 6     | 9           | 100.00%     |
-| Krolya        | 136   | 272         | 99.63%      |
-| gathered      | 11    | 14          | 100.00%     |
-| reported      | 8     | 14          | 100.00%     |
-| staticf0x     | 52    | 110         | 100.00%     |
-| staticf0xElin | 126   | 278         | 100.00%     |
-| **Total**     | 339   | 697         | **99.86%**  |
+| Data set      | Items | Screenshots | Found | Accuracy    |
+| ------------- | ----- | ----------- | ----- | ----------- |
+| Elinvynia     | 6     | 9           | 9     | 100.00%     |
+| Krolya        | 136   | 272         | 271   | 99.63%      |
+| gathered      | 11    | 14          | 14    | 100.00%     |
+| reported      | 9     | 15          | 15    | 100.00%     |
+| staticf0x     | 52    | 110         | 110   | 100.00%     |
+| staticf0xElin | 126   | 278         | 278   | 100.00%     |
+| **Total**     | 340   | 698         | 697   | **99.86%**  |
 
 Legend:
 
