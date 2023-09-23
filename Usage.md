@@ -20,13 +20,19 @@ Use the menu option *Edit > Change screenshot shortcut* to configure the shortcu
 
 In the [Installation](https://github.com/staticf0x/unique-matcher/wiki/Installation#start-the-ahk-shortcut) section you should have started the AHK shortcut script. By pressing <kbd>Win</kbd>+<kbd>s</kbd> a new screenshot is put into **data/queue** folder.
 
-![2023-09-19_09-29](https://github.com/staticf0x/unique-matcher/assets/44530786/140f9c26-8c53-49c4-bf98-36b4701afdf1)
+![Screenshot from 2023-09-23 18-39-03](https://github.com/staticf0x/unique-matcher/assets/44530786/f4b6101a-477d-46e6-afd2-0804002db33e)
 
 The app processes screenshots from the `data/queue` folder, on success they are placed in `data/done` and on error into `data/errors`.
 
 ## Results
 
 Results are saved into a CSV file in `data/results`. The files are named according to the current date and time. If you click the *Create snapshot* button, a new file will be created and used until the app is closed or you click the button again. This is useful to differentiate between several runs/maps/locations.
+
+### Combining results
+
+Since version 0.5.0 you can combine several results CSVs into one. Click on *Results > Combine CSVs* and then check all files you want to combine. Clicking on the file name will display a preview.
+
+![Screenshot from 2023-09-23 18-34-49](https://github.com/staticf0x/unique-matcher/assets/44530786/0e2847a8-539c-467e-9410-202cb18ebc14)
 
 ## Logs
 
