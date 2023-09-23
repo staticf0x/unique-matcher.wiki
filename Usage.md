@@ -18,7 +18,7 @@ Use the menu option *Edit > Change screenshot shortcut* to configure the shortcu
 
 ## Obtaining screenshots
 
-In the [Installation](https://github.com/staticf0x/unique-matcher/wiki/Installation#start-the-ahk-shortcut) section you should have started the AHK shortcut script. By pressing <kbd>Win</kbd>+<kbd>s</kbd> a new screenshot is put into **data/queue** folder.
+In the [Installation](https://github.com/staticf0x/unique-matcher/wiki/Installation#start-the-ahk-shortcut) section you should have started the AHK shortcut script. By pressing <kbd>Win</kbd>+<kbd>S</kbd> a new screenshot is put into **data/queue** folder.
 
 ![Screenshot from 2023-09-23 18-39-03](https://github.com/staticf0x/unique-matcher/assets/44530786/f4b6101a-477d-46e6-afd2-0804002db33e)
 
