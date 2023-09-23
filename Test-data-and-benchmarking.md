@@ -1,15 +1,16 @@
 ## Results
 
 You can obtain these numbers by running by running the Benchmark.
+
 | Data set      | Items | Screenshots | Found | Accuracy    |
 | ------------- | ----- | ----------- | ----- | ----------- |
 | Elinvynia     | 6     | 9           | 9     | 100.00%     |
 | Krolya        | 131   | 265         | 264   | 99.62%      |
-| gathered      | 11    | 14          | 14    | 100.00%     |
+| gathered      | 28    | 32          | 32    | 100.00%     |
 | reported      | 9     | 15          | 15    | 100.00%     |
 | staticf0x     | 52    | 110         | 110   | 100.00%     |
 | staticf0xElin | 126   | 278         | 278   | 100.00%     |
-| **Total**     | 335   | 691         | 690   | **99.86%**  |
+| **Total**     | 352   | 709         | 708   | **99.86%**  |
 
 Legend:
 
