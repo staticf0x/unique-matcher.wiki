@@ -1,16 +1,15 @@
 ## Results
 
 You can obtain these numbers by running by running the Benchmark.
-
 | Data set      | Items | Screenshots | Found | Accuracy    |
 | ------------- | ----- | ----------- | ----- | ----------- |
 | Elinvynia     | 6     | 9           | 9     | 100.00%     |
 | Krolya        | 131   | 265         | 264   | 99.62%      |
-| gathered      | 28    | 32          | 32    | 100.00%     |
+| gathered      | 77    | 85          | 85    | 100.00%     |
 | reported      | 9     | 15          | 15    | 100.00%     |
 | staticf0x     | 52    | 110         | 110   | 100.00%     |
 | staticf0xElin | 126   | 278         | 278   | 100.00%     |
-| **Total**     | 352   | 709         | 708   | **99.86%**  |
+| **Total**     | 401   | 762         | 761   | **99.87%**  |
 
 Legend:
 
@@ -22,6 +21,7 @@ Notes:
 
 - Only drop-enabled and natural drops are counted
 - In the Krolya's data set, there is only one failing screenshot of Maligaro's Cruelty because it has background noise
+- Unless otherwise specified, the data is gathered using the latest version of Unique Matcher
 
 ## Benchmark
 
