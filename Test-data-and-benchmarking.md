@@ -1,18 +1,20 @@
 ## Results
 
 You can obtain these numbers by running by running the Benchmark.
-| Data set      | Items | Screenshots | Found | Accuracy    |
-| ------------- | ----- | ----------- | ----- | ----------- |
-| Elinvynia     | 6     | 9           | 9     | 100.00%     |
-| Krolya        | 131   | 265         | 264   | 99.62%      |
-| gathered      | 77    | 85          | 85    | 100.00%     |
-| reported      | 9     | 15          | 15    | 100.00%     |
-| staticf0x     | 52    | 110         | 110   | 100.00%     |
-| staticf0xElin | 126   | 278         | 278   | 100.00%     |
-| **Total**     | 401   | 762         | 761   | **99.87%**  |
+
+| Data set      | Items | Coverage | Screenshots | Found | Accuracy    |
+| ------------- | ----- | -------- | ----------- | ----- | ----------- |
+| Elinvynia     | 6     | 1.00%    | 9           | 9     | 100.00%     |
+| Krolya        | 131   | 21.80%   | 265         | 264   | 99.62%      |
+| gathered      | 132   | 21.96%   | 158         | 158   | 100.00%     |
+| reported      | 10    | 1.66%    | 17          | 17    | 100.00%     |
+| staticf0x     | 52    | 8.65%    | 110         | 110   | 100.00%     |
+| staticf0xElin | 126   | 20.97%   | 278         | 278   | 100.00%     |
+| **Total**     | 315   | 52.41%   | 837         | 836   | **99.88%**  |
 
 Legend:
 
+- `Coverage` column shows how many items out of the database were covered, e.g. if 100 distinct unique items are in the data set (with 601 items in total), the coverage will be 16.6%. The total coverage shows the percentage across all data sets, so that no unique item is counted twice.
 - `reported` data set is from all reported issues (either on GitHub or Discord), after fixing the issues and verifying the results
 - `gathered` data set comes from screenshots gathered using Unique Matcher during testing, all manually verified
 - All other data sets are from individual contributors gathered manually (usually having 1+ unidentified variant and 1+ identified variant)
