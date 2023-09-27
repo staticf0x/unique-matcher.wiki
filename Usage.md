@@ -58,7 +58,7 @@ Since the item image is semi-transparent, you can see what's in the background a
 | ---- | ----------- | ----------- |
 | ![m3](https://github.com/staticf0x/unique-matcher/assets/44530786/43ce4410-57ee-43d1-9e43-1d2e5bd17a7d) | ![m1](https://github.com/staticf0x/unique-matcher/assets/44530786/1da60de1-9fb7-4121-b58d-2c3e896e51fc) | ![m2](https://github.com/staticf0x/unique-matcher/assets/44530786/6a294d3a-eaee-436f-bc0e-a12ee93288df) |
 
-General rule of a thumb is that the more uniform the background, the better the results.
+General rule of a thumb is that the more uniform the background, the better the results. This usually affect small items (rings, amulets, ...) and "thin" items (daggers, wands, ...) more than others.
 
 ## Daggers and wands with 2-3 sockets
 
