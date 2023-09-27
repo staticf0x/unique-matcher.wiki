@@ -74,3 +74,13 @@ This item base is known to cause issues. If you take a look at [Turquoise Amulet
 ## Aliased items
 
 Some items have variants that have the same image. The best example is [Agnerod South](https://www.poewiki.net/wiki/Agnerod_South) and its variants North, West and East. This is impossible for Unique Matcher to distinguish, so it will detect **Agnerod South** every time either variant drops.
+
+## Berek's rings
+
+[Berek's Pass](https://www.poewiki.net/wiki/Berek%27s_Pass), [Berek's Grip](https://www.poewiki.net/wiki/Berek%27s_Grip) and [Berek's Respite](https://www.poewiki.net/wiki/Berek%27s_Respite) are three very similar Two-Stone Rings. In this case a [different method](https://github.com/staticf0x/unique-matcher/wiki/Detection-process#histogram-comparison) is used for identifying those than with other items. But it still might not be 100% accurate, so if one of these drop, please pay attention to the result table to check if they were correctly identified.
+
+| Berek's Pass | Berek's Grip | Berek's Respite |
+| ------------ | ------------ | --------------- |
+| ![bereks-pass](https://github.com/staticf0x/unique-matcher/assets/44530786/abffb279-b5a4-4397-98a2-cfede7813709) | ![bereks-grip](https://github.com/staticf0x/unique-matcher/assets/44530786/3e0a18a4-8d0e-4725-b0d5-9a7d25047ff4) | ![bereks-respite](https://github.com/staticf0x/unique-matcher/assets/44530786/f1451dfb-a701-4a22-b760-3456f1446585) |
+
+
