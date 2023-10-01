@@ -5,12 +5,12 @@ You can obtain these numbers by running by running the Benchmark.
 | Data set      | Items | Coverage | Screenshots | Found | Accuracy    |
 | ------------- | ----- | -------- | ----------- | ----- | ----------- |
 | Elinvynia     | 6     | 1.00%    | 9           | 9     | 100.00%     |
-| Krolya        | 131   | 21.80%   | 265         | 264   | 99.62%      |
-| gathered      | 522   | 86.86%   | 3513        | 3503  | 99.72%      |
+| Krolya        | 131   | 21.76%   | 265         | 264   | 99.62%      |
+| gathered      | 544   | 90.37%   | 4998        | 4984  | 99.72%      |
 | reported      | 10    | 1.66%    | 17          | 17    | 100.00%     |
-| staticf0x     | 52    | 8.65%    | 110         | 110   | 100.00%     |
-| staticf0xElin | 126   | 20.97%   | 278         | 278   | 100.00%     |
-| **Total**     | 532   | 88.52%   | 4192        | 4181  | **99.74%**  |
+| staticf0x     | 52    | 8.64%    | 110         | 110   | 100.00%     |
+| staticf0xElin | 126   | 20.93%   | 278         | 278   | 100.00%     |
+| **Total**     | 548   | 91.03%   | 5677        | 5662  | **99.74%**  |
 
 Legend:
 
