@@ -14,7 +14,7 @@ You can obtain these numbers by running by running the Benchmark.
 
 Legend:
 
-- `Coverage` column shows how many items out of the database were covered, e.g. if 100 distinct unique items are in the data set (with 601 items in total), the coverage will be 16.6%. The total coverage shows the percentage across all data sets, so that no unique item is counted twice.
+- `Coverage` column shows how many items from the [database](https://github.com/staticf0x/unique-matcher/blob/master/assets/items.csv) were covered, e.g. if 100 distinct unique items are in the data set (with 601 items in total), the coverage will be 16.6%. The total coverage shows the percentage across all data sets, so that no unique item is counted twice.
 - `reported` data set is from all reported issues (either on GitHub or Discord), after fixing the issues and verifying the results
 - `gathered` data set comes from screenshots gathered using Unique Matcher during testing, all manually verified
 - All other data sets are from individual contributors gathered manually (usually having 1+ unidentified variant and 1+ identified variant)
