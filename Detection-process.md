@@ -56,6 +56,12 @@ For some items the template matching doesn't provide accurate enough results. Fo
 
 The best example of items that need histogram comparison is [Berek's Pass](https://www.poewiki.net/wiki/Berek%27s_Pass), [Berek's Grip](https://www.poewiki.net/wiki/Berek%27s_Grip) and [Berek's Respite](https://www.poewiki.net/wiki/Berek%27s_Respite). Since the template matching only uses grayscale images, the subtle difference between the colored stones cannot be detected. However, a histogram provides the information about colors in the image, which is why Two-Stone Rings are always matched using histogram comparison.
 
+## Solaris Circlet
+
+For items [Flamesight](https://www.poewiki.net/wiki/Flamesight), [Galesight](https://www.poewiki.net/wiki/Galesight) and [Thundersight](https://www.poewiki.net/wiki/Thundersight) previous methods will fail. Template matching will get us all three circlets with similar `min_val`, but histogram comparison is impossible, since all three can have up to four sockets with different colors. The only thing that's constant in the images are the gems located on the left and right sides of the circlet, with only the left one being unobstructed enough. Therefore, in this case we can crop out the gem and compute average colors for each channel (R, G, B) and pick the correct one based on that:
+
+![image](https://github.com/staticf0x/unique-matcher/assets/44530786/6ad33917-4295-4388-8cdf-c30cc3540b8c)
+
 ## Picking aliased items
 
 If the process finds that the identified item is an alias, the non-aliased version of an item is returned. For example, [Agnerod West](https://www.poewiki.net/wiki/Agnerod_West) will always be detected as [Agnerod South](https://www.poewiki.net/wiki/Agnerod_South).
