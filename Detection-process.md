@@ -58,7 +58,7 @@ The best example of items that need histogram comparison is [Berek's Pass](https
 
 ## Solaris Circlet
 
-For items [Flamesight](https://www.poewiki.net/wiki/Flamesight), [Galesight](https://www.poewiki.net/wiki/Galesight) and [Thundersight](https://www.poewiki.net/wiki/Thundersight) previous methods will fail. Template matching will get us all three circlets with similar `min_val`, but histogram comparison is impossible, since all three can have up to four sockets with different colors. The only thing that's constant in the images are the gems located on the left and right sides of the circlet, with only the left one being unobstructed enough. Therefore, in this case we can crop out the gem and compute average colors for each channel (R, G, B) and pick the correct one based on that:
+For items [Flamesight](https://www.poewiki.net/wiki/Flamesight), [Galesight](https://www.poewiki.net/wiki/Galesight) and [Thundersight](https://www.poewiki.net/wiki/Thundersight), all previous methods will fail. Template matching will get us all three circlets with similar `min_val`, but histogram comparison is impossible, since all three can have up to four sockets with different colors. The only thing that's constant in the images are the gems located on the left and right sides of the circlet, with only the left one being unobstructed enough. Therefore, in this case we can crop out the gem and compute average colors for each channel (R, G, B) and pick the correct one based on that:
 
 ![image](https://github.com/staticf0x/unique-matcher/assets/44530786/6ad33917-4295-4388-8cdf-c30cc3540b8c)
 
