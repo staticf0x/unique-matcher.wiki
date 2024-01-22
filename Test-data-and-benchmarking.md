@@ -13,6 +13,8 @@ You can obtain these numbers by running by running the Benchmark.
 | staticf0xElin |     126 | 20.49%     | 278 / 278    | 100.00%    |
 | **Total**     |     557 | 90.57%     | 6995 / 7008  | **99.81%** |
 
+Items in DB: 615
+
 Legend:
 
 - `Coverage` column shows how many items from the [database](https://github.com/staticf0x/unique-matcher/blob/master/assets/items.csv) were covered, e.g. if 100 distinct unique items are in the data set (with 601 items in total), the coverage will be 16.6%. The total coverage shows the percentage across all data sets, so that no unique item is counted twice.
@@ -23,7 +25,6 @@ Legend:
 Notes:
 
 - Only drop-enabled and natural drops are counted
-- In the Krolya's data set, there is only one failing screenshot of Maligaro's Cruelty because it has background noise
 - Unless otherwise specified, the data is gathered using the latest version of Unique Matcher
 
 ## Benchmark
