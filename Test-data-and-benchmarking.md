@@ -40,3 +40,54 @@ example
     ├── Screenshot from 2023-08-25 18-02-47.png
     └── Screenshot from 2023-08-25 18-02-52.png
 ```
+
+## Missing items
+
+The following items are not yet covered in the test data. If you have a screenshot of these **unidentified** and **identified**, please consider [contributing](https://github.com/staticf0x/unique-matcher/wiki/How-to-contribute#test-data-sets) the screenshots to help improve Unique Matcher's accuracy.
+
+| Base                   | Found   | Missing items                                                               |
+|------------------------|---------|-----------------------------------------------------------------------------|
+| Agate Amulet           | 3/4     | Voll's Devotion                                                             |
+| Assassin Bow           | 1/2     | Darkscorn                                                                   |
+| Carved Wand            | 1/2     | The Poet's Pen                                                              |
+| Cloth Belt             | 5/7     | Sunblast, Bound Fate                                                        |
+| Cobalt Jewel           | 1/3     | Dead Reckoning, Unending Hunger                                             |
+| Coral Amulet           | 4/5     | Ikiaho's Promise                                                            |
+| Crimson Jewel          | 0/5     | Firesong, Bloodnotch, Might of the Meek, Immutable Force, Inspired Learning |
+| Ebony Tower Shield     | 1/2     | Tukohama's Fortress                                                         |
+| Elegant Round Shield   | 1/2     | The Squire                                                                  |
+| Engraved Greatsword    | 0/1     | Rakiata's Dance                                                             |
+| Fiend Dagger           | 1/2     | Arakaali's Fang                                                             |
+| Fishing Rod            | 0/1     | Reefbane                                                                    |
+| Goathide Boots         | 1/2     | Abberath's Hooves                                                           |
+| Gold Amulet            | 3/5     | Bisco's Collar, The Ascetic                                                 |
+| Grand Mana Flask       | 0/1     | Zerphi's Last Breath                                                        |
+| Heavy Belt             | 6/7     | Kaom's Binding                                                              |
+| Hellions Paw           | 0/1     | Bloodseeker                                                                 |
+| Imperial Bow           | 1/2     | Lioneye's Glare                                                             |
+| Imperial Skean         | 1/2     | Divinarius                                                                  |
+| Iron Circlet           | 1/2     | Asenath's Mark                                                              |
+| Karui Maul             | 0/1     | Marohi Erqi                                                                 |
+| Karui Sceptre          | 1/2     | Maata's Teaching                                                            |
+| Lacquered Garb         | 1/2     | Cloak of Defiance                                                           |
+| Majestic Plate         | 0/1     | Utula's Hunger                                                              |
+| Moonstone Ring         | 4/6     | Anathema, Tawhanuku's Timing                                                |
+| Murder Mitts           | 2/3     | Thunderfist                                                                 |
+| Necromancer Silks      | 1/2     | Fleshcrafter                                                                |
+| Paua Amulet            | 1/3     | Atziri's Foible, Defiance of Destiny                                        |
+| Prophet Crown          | 2/3     | The Brine Crown                                                             |
+| Regicide Mask          | 1/2     | Akoya's Gaze                                                                |
+| Riveted Boots          | 0/1     | Ralakesh's Impatience                                                       |
+| Sages Robe             | 1/2     | Dialla's Malefaction                                                        |
+| Saints Hauberk         | 1/2     | Doryani's Prototype                                                         |
+| Sapphire Flask         | 0/1     | Taste of Hate                                                               |
+| Siege Axe              | 0/1     | Soul Taker                                                                  |
+| Slaughter Knife        | 0/1     | Bino's Kitchen Knife                                                        |
+| Spidersilk Robe        | 1/2     | The Covenant                                                                |
+| Spine Bow              | 1/2     | Voltaxic Rift                                                               |
+| Studded Belt           | 1/2     | Ryslatha's Coil                                                             |
+| Titanium Spirit Shield | 0/1     | Rathpith Globe                                                              |
+| Two-Point Arrow Quiver | 1/2     | Rigwald's Quills                                                            |
+| Two-Stone Ring         | 4/5     | Call of the Brotherhood                                                     |
+| Vaal Claw              | 1/2     | Essentia Sanguis                                                            |
+| Viridian Jewel         | 5/6     | Ancestral Vision                                                            |
