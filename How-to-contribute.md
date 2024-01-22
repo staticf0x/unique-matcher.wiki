@@ -8,7 +8,11 @@ Accuracy testing is always appreciated. Download, install and run the app. Run a
 
 ## Test data sets
 
-In the section [Test data and benchmarking](https://github.com/staticf0x/unique-matcher/wiki/Test-data-and-benchmarking) you can see the accuracy on manually gathered samples. Since version 0.3.0, Unique Matcher has an option *Help > Create test data set* which will create a ZIP file of processed screenshots, which you can then contribute. Upload it to Google Drive, Dropbox, One Drive or similar and share the link either in [Issues](https://github.com/staticf0x/unique-matcher/issues) or in *#tooldev-chat* channel on Prohibited Library's Discord server.
+In the section [Test data and benchmarking](https://github.com/staticf0x/unique-matcher/wiki/Test-data-and-benchmarking) you can see the accuracy on manually gathered samples. To contribute new data sets, follow these instructions:
+
+* In Unique Matcher, choose the option *Help > Create test data set* which will create a ZIP file of processed screenshots
+* Upload the ZIP file to a service of your choosing: Google Drive, Dropbox, One Drive or similar
+* Share the link either in [Issues](https://github.com/staticf0x/unique-matcher/issues) or in *#tooldev-chat* channel on Prohibited Library's Discord server.
 
 ## Documentation
 
