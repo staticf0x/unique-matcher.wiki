@@ -2,13 +2,11 @@
 
 ## Resolution
 
-Unique Matcher currently supports only resolution of 1920x1080px in fullscreen mode. If you play PoE in windowed mode, the matching will likely fail. 
-
-> **NOTE**: You can optionally force enable other resolutions by setting `OPT_ALLOW_NON_FULLHD` in `unique_matcher/constants.py` to `True`, but you have been warned.
+Unique Matcher currently supports only resolution of 1920x1080px in fullscreen mode. If you play PoE in windowed mode, the accuracy may decrease. Playing in 1920x1080px windowed mode on larger screen (e.g. 4K) should still work, though the processing speed might be impacted due to loading larger images.
 
 ## Socket notches
 
-Using socket notches other than the basic ones will decrease accuracy on socketed items (the more sockets, the lower the accuracy). For best results use the basic ones.
+Using socket notches other than the basic ones will decrease accuracy on socketed items (the more sockets, the lower the accuracy). Even though testing showed that notches are not such a big problem, for the best results use the basic ones.
 
 ## Changing the screenshot shortcut
 
@@ -48,9 +46,9 @@ As already mentioned, Socket Notches affect the accuracy. Here you can see the d
 | ---- | ---- | ----------- |
 | ![1](https://github.com/staticf0x/unique-matcher/assets/44530786/aa6a9be9-8c0b-44fb-8654-006894d3c9aa) | ![2](https://github.com/staticf0x/unique-matcher/assets/44530786/5733635a-8d23-4c33-9ecc-60d2590e6f8a) | ![3](https://github.com/staticf0x/unique-matcher/assets/44530786/e6d21906-b2e0-4c84-9caf-538e00c1d183) |
 
-You can of course test the app with any notches, it should probably still be very accurate.
-
 ## Background noise
+
+> **Note**: This has been fixed in v0.7.0
 
 Since the item image is semi-transparent, you can see what's in the background and so does Unique Matcher. If the item cannot be detected, try moving it somewhere without stuff in background. See different [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) for example:
 
