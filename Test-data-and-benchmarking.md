@@ -136,3 +136,20 @@ Ran on Ryzen 5600 with 8 threads (8 items processed in parallel).
 |         0 |    1933 | 402ms  | 44ms  | 266ms | 589ms |
 |         4 |    1754 | 387ms  | 49ms  | 263ms | 597ms |
 |         3 |    1974 | 382ms  | 50ms  | 243ms | 675ms |
+
+## Bases most likely to experience worse accuracy
+
+This table shows `min_val` of [template matching](https://github.com/staticf0x/unique-matcher/wiki/Detection-process#template-matching) algorithm on the worst 10 item bases, sorted by 75% percentile. The lower the `min_val`, the better, maximum is 1.0, items are only considered as identified if `min_val <= 0.96`. As seen in the table, Eternal Sword in some cases is getting close to that `min_val` threshold.
+
+| Item base      |   Count |     Mean |         Std |      Min |      25% |      50% |      75% |      Max |
+|----------------|---------|----------|-------------|----------|----------|----------|----------|----------|
+| Eternal Sword  |      23 | 0.606707 |   0.188741  | 0.16595  | 0.525276 | 0.616685 | 0.734043 | 0.936182 |
+| Death Bow      |      16 | 0.545318 |   0.100011  | 0.38545  | 0.493082 | 0.527202 | 0.566099 | 0.796749 |
+| Spiraled Wand  |      14 | 0.445211 |   0.0957488 | 0.284219 | 0.373543 | 0.461773 | 0.526432 | 0.568439 |
+| Ezomyte Staff  |      21 | 0.447989 |   0.0749969 | 0.336764 | 0.3983   | 0.439883 | 0.496357 | 0.594609 |
+| Spine Bow      |       8 | 0.415173 |   0.0375281 | 0.359883 | 0.385623 | 0.414918 | 0.45061  | 0.461652 |
+| Ezomyte Axe    |      30 | 0.411596 |   0.0877233 | 0.283284 | 0.366445 | 0.391909 | 0.434933 | 0.69234  |
+| Gold Amulet    |      27 | 0.371971 |   0.0422855 | 0.289493 | 0.361236 | 0.36732  | 0.398582 | 0.448826 |
+| Stibnite Flask |       2 | 0.304988 |   0.146431  | 0.201446 | 0.253217 | 0.304988 | 0.35676  | 0.408531 |
+| Cobalt Jewel   |       1 | 0.35136  | nan         | 0.35136  | 0.35136  | 0.35136  | 0.35136  | 0.35136  |
+| Coral Amulet   |      28 | 0.249799 |   0.108789  | 0.111632 | 0.176555 | 0.226215 | 0.342137 | 0.446503 |
