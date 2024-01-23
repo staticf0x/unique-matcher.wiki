@@ -2,18 +2,16 @@
 
 You can obtain these numbers by running by running the Benchmark.
 
-| Data set      |   Items | Coverage   | Identified   | Accuracy   |
-|---------------|---------|------------|--------------|------------|
-| 3.23          |       3 | 0.49%      | 8 / 8        | 100.00%    |
-| Elinvynia     |       6 | 0.98%      | 9 / 9        | 100.00%    |
-| Krolya        |     131 | 21.30%     | 264 / 265    | 99.62%     |
-| gathered      |     553 | 89.92%     | 6309 / 6321  | 99.81%     |
-| reported      |      10 | 1.63%      | 17 / 17      | 100.00%    |
-| staticf0x     |      52 | 8.46%      | 110 / 110    | 100.00%    |
-| staticf0xElin |     126 | 20.49%     | 278 / 278    | 100.00%    |
-| **Total**     |     557 | 90.57%     | 6995 / 7008  | **99.81%** |
-
-Items in DB: 615
+| Data set      | Items     | Coverage   | Identified   | Accuracy   |
+|---------------|-----------|------------|--------------|------------|
+| 3.23          | 3         | 0.49%      | 8 / 8        | 100.00%    |
+| Elinvynia     | 6         | 0.98%      | 9 / 9        | 100.00%    |
+| Krolya        | 131       | 21.30%     | 265 / 265    | 100.00%    |
+| gathered      | 553       | 89.92%     | 6320 / 6321  | 99.98%     |
+| reported      | 18        | 2.93%      | 28 / 28      | 100.00%    |
+| staticf0x     | 52        | 8.46%      | 110 / 110    | 100.00%    |
+| staticf0xElin | 126       | 20.49%     | 278 / 278    | 100.00%    |
+| **Total**     | 557 / 615 | 90.57%     | 7018 / 7019  | **99.99%** |
 
 Legend:
 
@@ -93,3 +91,12 @@ The following items are not yet covered in the test data. If you have a screensh
 | Two-Stone Ring         | 4/5     | [Call of the Brotherhood](https://www.poewiki.net/wiki/Call_of_the_Brotherhood)                                                                                                                                                                                                                                     |
 | Vaal Claw              | 1/2     | [Essentia Sanguis](https://www.poewiki.net/wiki/Essentia_Sanguis)                                                                                                                                                                                                                                                   |
 | Viridian Jewel         | 5/6     | [Ancestral Vision](https://www.poewiki.net/wiki/Ancestral_Vision)                                                                                                                                                                                                                                                   |
+
+## History of accuracy
+
+| App version | Total accuracy |
+| ----------- | -------------- |
+| 0.7.0       | 99.99%         |
+| 0.6.1       | 99.81%         |
+| 0.6.0       |                |
+| 0.5.0       |                |
