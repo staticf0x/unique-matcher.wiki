@@ -98,5 +98,8 @@ The following items are not yet covered in the test data. If you have a screensh
 | ----------- | -------------- |
 | 0.7.0       | 99.99%         |
 | 0.6.1       | 99.81%         |
-| 0.6.0       |                |
-| 0.5.0       |                |
+| 0.6.0       | 99.66%         |
+| 0.5.4       | 99.60%         |
+| 0.5.1       | 99.60%         |
+
+Older versions are not displayed due to improper benchmarking.
