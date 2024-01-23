@@ -103,3 +103,36 @@ The following items are not yet covered in the test data. If you have a screensh
 | 0.5.1       | 99.60%         |
 
 Older versions are not displayed due to improper benchmarking.
+
+## Performance
+
+Measured by `python3 tools/benchmark.py --github --json`, combined json: `jq -s ". | add" benchmark-*.json > combined.json`.
+
+Ran on Ryzen 5600 with 8 threads (8 items processed in parallel).
+
+### By identification method
+
+| Method               | Mean                  | Std                  | Min                  | Max                  |
+|----------------------|-----------------------|----------------------|----------------------|----------------------|
+| SOLARIS_CIRCLET      | 503ms                 | 29ms                 | 467ms                | 536ms                |
+| ITEM_NAME            | 444ms                 | 53ms                 | 282ms                | 675ms                |
+| TEMPLATE_MATCH       | 427ms                 | 51ms                 | 266ms                | 624ms                |
+| HISTOGRAM_MATCH      | 380ms                 | 28ms                 | 328ms                | 453ms                |
+| ONLY_UNIQUE_FOR_BASE | 364ms                 | 30ms                 | 243ms                | 528ms                |
+
+### By item being identified
+
+| Identified          | Mean                  | Std                  | Min                  | Max                  |
+|---------------------|-----------------------|----------------------|----------------------|----------------------|
+| Yes                 | 444ms                 | 53ms                 | 282ms                | 675ms                |
+| No                  | 388ms                 | 50ms                 | 243ms                | 624ms                |
+
+### By number of sockets
+
+| Sockets        | Mean                  | Std                  | Min                  | Max                  |
+|----------------|-----------------------|----------------------|----------------------|----------------------|
+|              1 | 415ms                 | 33ms                 | 324ms                | 481ms                |
+|              6 | 402ms                 | 67ms                 | 278ms                | 624ms                |
+|              0 | 402ms                 | 44ms                 | 266ms                | 589ms                |
+|              4 | 387ms                 | 49ms                 | 263ms                | 597ms                |
+|              3 | 382ms                 | 50ms                 | 243ms                | 675ms                |
