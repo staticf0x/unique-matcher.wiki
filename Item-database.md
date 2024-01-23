@@ -1,4 +1,4 @@
-The item database is stored in `items.csv`.
+The item database is stored in [`items.csv`](https://github.com/staticf0x/unique-matcher/blob/master/assets/items.csv).
 
 Each item has these properties:
 
