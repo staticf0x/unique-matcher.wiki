@@ -129,13 +129,15 @@ Ran on Ryzen 5600 with 8 threads (8 items processed in parallel).
 
 ### By number of sockets
 
+Only for template matching and histogram matching.
+
 |   Sockets |   Count | Mean   | Std   | Min   | Max   |
 |-----------|---------|--------|-------|-------|-------|
-|         1 |      61 | 415ms  | 33ms  | 324ms | 481ms |
-|         6 |    1297 | 402ms  | 67ms  | 278ms | 624ms |
-|         0 |    1933 | 402ms  | 44ms  | 266ms | 589ms |
-|         4 |    1754 | 387ms  | 49ms  | 263ms | 597ms |
-|         3 |    1974 | 382ms  | 50ms  | 243ms | 675ms |
+|         6 |     357 | 479ms  | 58ms  | 310ms | 624ms |
+|         4 |     369 | 444ms  | 39ms  | 344ms | 597ms |
+|         3 |     385 | 434ms  | 43ms  | 323ms | 581ms |
+|         1 |      56 | 415ms  | 33ms  | 324ms | 481ms |
+|         0 |    1343 | 407ms  | 41ms  | 266ms | 552ms |
 
 ## Bases most likely to experience worse accuracy
 
