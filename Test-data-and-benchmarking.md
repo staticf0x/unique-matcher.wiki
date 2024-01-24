@@ -114,18 +114,18 @@ Ran on Ryzen 5600 with 8 threads (8 items processed in parallel).
 
 | Method               |   Count | Mean   | Std   | Min   | Max   |
 |----------------------|---------|--------|-------|-------|-------|
-| SOLARIS_CIRCLET      |       6 | 503ms  | 29ms  | 467ms | 536ms |
-| ITEM_NAME            |     574 | 444ms  | 53ms  | 282ms | 675ms |
-| TEMPLATE_MATCH       |    2485 | 427ms  | 51ms  | 266ms | 624ms |
-| HISTOGRAM_MATCH      |      25 | 380ms  | 28ms  | 328ms | 453ms |
-| ONLY_UNIQUE_FOR_BASE |    3929 | 364ms  | 30ms  | 243ms | 528ms |
+| ITEM_NAME            |     574 | 438ms  | 55ms  | 283ms | 648ms |
+| SOLARIS_CIRCLET      |       6 | 422ms  | 22ms  | 386ms | 445ms |
+| TEMPLATE_MATCH       |    2485 | 380ms  | 37ms  | 248ms | 574ms |
+| ONLY_UNIQUE_FOR_BASE |    3929 | 364ms  | 33ms  | 250ms | 809ms |
+| HISTOGRAM_MATCH      |      25 | 351ms  | 34ms  | 293ms | 485ms |
 
 ### By item being identified
 
 | Identified   |   Count | Mean   | Std   | Min   | Max   |
 |--------------|---------|--------|-------|-------|-------|
-| Yes          |     575 | 444ms  | 53ms  | 282ms | 675ms |
-| No           |    6444 | 388ms  | 50ms  | 243ms | 624ms |
+| Yes          |     575 | 438ms  | 55ms  | 283ms | 648ms |
+| No           |    6444 | 370ms  | 35ms  | 248ms | 809ms |
 
 ### By number of sockets
 
@@ -133,11 +133,11 @@ Only for template matching and histogram matching.
 
 |   Sockets |   Count | Mean   | Std   | Min   | Max   |
 |-----------|---------|--------|-------|-------|-------|
-|         6 |     357 | 479ms  | 58ms  | 310ms | 624ms |
-|         4 |     369 | 444ms  | 39ms  | 344ms | 597ms |
-|         3 |     385 | 434ms  | 43ms  | 323ms | 581ms |
-|         1 |      56 | 415ms  | 33ms  | 324ms | 481ms |
-|         0 |    1343 | 407ms  | 41ms  | 266ms | 552ms |
+|         6 |     357 | 408ms  | 36ms  | 262ms | 506ms |
+|         4 |     369 | 389ms  | 35ms  | 293ms | 564ms |
+|         3 |     385 | 385ms  | 34ms  | 299ms | 574ms |
+|         1 |      56 | 381ms  | 32ms  | 297ms | 443ms |
+|         0 |    1343 | 369ms  | 33ms  | 248ms | 551ms |
 
 ## Bases most likely to experience worse accuracy
 
