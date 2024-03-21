@@ -37,5 +37,6 @@ You can optionally use the Rust tool included in the project. Go into `screen` f
 
 and then setup your shortcut to `(cd ~/path/to/unique-matcher && ./screen)`.
 
-> **NOTE**: On Gnome/Wayland you'll have to endure the constant flash effect during screenshotting
-until [this](https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/3866) is implemented.
+> [!NOTE]
+> On Gnome/Wayland you'll have to endure the constant flash effect during screenshotting
+until [this](https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/3866) is fixed.
