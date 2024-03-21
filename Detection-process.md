@@ -36,7 +36,8 @@ If the previous step got us the correct item name, the detection is done and we 
 
 If the unique item is the only one for a given base, the detection is done and again we have 100% accurate result.
 
-*Note*: this is where the attributes `enabled` (drop-disabled items) and `global` (specific drops) come in handy to limit the amount of possible uniques per base.
+> [!note]
+> This is where the attributes `enabled` (drop-disabled items) and `global` (specific drops) come in handy to limit the amount of possible uniques per base.
 
 ## Template matching
 
