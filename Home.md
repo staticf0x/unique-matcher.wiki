@@ -12,7 +12,8 @@ MacOS is not supported, if there's anyone playing on this system and you want to
 
 There are separate sections for [Initial Setup](https://github.com/staticf0x/unique-matcher/wiki/Usage#initial-setup) and [Running the app](https://github.com/staticf0x/unique-matcher/wiki/Usage#running-the-app).
 
-If you want to use Unique Matcher for serious science, please pay attention to [Factors affecting detection accuracy](https://github.com/staticf0x/unique-matcher/wiki/Usage#factors-affecting-detection-accuracy).
+> [!important]
+> If you want to use Unique Matcher for serious science, please pay attention to [Factors affecting detection accuracy](https://github.com/staticf0x/unique-matcher/wiki/Usage#factors-affecting-detection-accuracy).
 
 If you want to learn more about how Unique Matcher identifies unique items, read about [Detection process](https://github.com/staticf0x/unique-matcher/wiki/Detection-process).
 
