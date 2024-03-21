@@ -48,7 +48,8 @@ As already mentioned, Socket Notches affect the accuracy. Here you can see the d
 
 ## Background noise
 
-> **Note**: This has been fixed in v0.7.0
+> [!note]
+> This has been fixed in v0.7.0
 
 Since the item image is semi-transparent, you can see what's in the background and so does Unique Matcher. If the item cannot be detected, try moving it somewhere without stuff in background. See different [Maligaro's Cruelty](https://www.poewiki.net/wiki/Maligaro%27s_Cruelty) for example:
 
