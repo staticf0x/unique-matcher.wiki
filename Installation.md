@@ -17,7 +17,7 @@ Run **UniqueMatcher.exe**, which generates a script for AHK and then use *File >
 You need Python 3.11+ and [Poetry](https://github.com/python-poetry/poetry).
 
 1. Install poetry: `pip3 install --user poetry` (or any other way depending on your system)
-2. Install project dependencies: `poetry install`
+2. Install project dependencies: `poetry install --no-root`
 3. Enter Poetry shell: `poetry shell` or run the app: `poetry run python3 main.py`
 
 ## Tesseract
