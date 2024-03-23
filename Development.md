@@ -16,3 +16,11 @@ DATA_SET=example pytest -v -n auto tests/test_matcher.py::test_find_item_contain
 ```
 
 or use the helper script: `python3 run_tests.py` which lets you pick the data set interactively.
+
+# Building for Windows
+
+1. Go to `screen/` and run `cargo build --release`
+2. Copy `screen/target/release/screen.exe` to the root folder
+3. Run `build.bat`
+4. Open `um_inst.iss` in Inno Setup and click Compile
+5. The resulting installer should be ready and contain everything necessary to run Unique Matcher on Windows
